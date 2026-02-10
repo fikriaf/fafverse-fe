@@ -1,0 +1,9 @@
+
+{
+  "name": "FAFVERSE - Personal AI Universe",
+  "description": "A high-fidelity, cyber-brutalist interface for personal AI development, featuring core intelligence hubs, experimental labs, and autonomous agent orchestration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

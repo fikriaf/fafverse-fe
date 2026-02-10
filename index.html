@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAFVERSE - Personal AI Development Universe</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Mono:wght@400;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#00f6ff",
+                        "accent-magenta": "#ff00ff",
+                        "background-dark": "#050a0a",
+                        "surface-dark": "#0c1818",
+                        "void-black": "#000000",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "mono": ["Space Mono", "monospace"],
+                        "serif": ["Instrument Serif", "serif"],
+                        "terminal": ["JetBrains Mono", "monospace"]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #050a0a;
+            color: #e2e8f0;
+            cursor: crosshair;
+        }
+        .cyber-grid {
+            background-image: linear-gradient(rgba(0, 246, 255, 0.05) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(0, 246, 255, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .glow-text {
+            text-shadow: 0 0 10px rgba(0, 246, 255, 0.5), 0 0 20px rgba(0, 246, 255, 0.3);
+        }
+        .glow-border {
+            box-shadow: 0 0 15px rgba(0, 246, 255, 0.2);
+        }
+        .brutalist-card {
+            border: 1px solid rgba(0, 246, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        .brutalist-card:hover {
+            border-color: #ff00ff;
+            box-shadow: -4px -4px 0px #00f6ff, 4px 4px 0px #ff00ff;
+            transform: translate(-2px, -2px);
+        }
+        .scanline {
+            background: linear-gradient(to bottom, transparent 50%, rgba(0, 246, 255, 0.02) 50%);
+            background-size: 100% 4px;
+            pointer-events: none;
+        }
+        ::-webkit-scrollbar {
+            width: 4px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #050a0a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #00f6ff33;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #00f6ff;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+
+</head>
+<body class="font-display antialiased select-none">
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
